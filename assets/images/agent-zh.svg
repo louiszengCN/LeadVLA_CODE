@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="52" viewBox="0 0 396 52" role="img" aria-labelledby="title">
+  <title id="title">用 Agent 快速开始 · AGENTS.md</title>
+  <rect width="396" height="52" rx="10" fill="#c42036"/>
+  <path d="M264 11v30" stroke="#fff" stroke-opacity=".43"/>
+  <g transform="translate(15 9)" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path d="M17 8V4M2 17v5m30-5v5"/>
+    <circle cx="17" cy="3" r="2.3" fill="#fff" stroke="none"/>
+    <rect x="5" y="9" width="24" height="20" rx="6"/>
+    <path d="M12 16v2m10-2v2m-8 5q3 2 6 0"/>
+  </g>
+  <text x="156" y="32" text-anchor="middle" font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#fff">用 Agent 快速开始</text>
+  <text x="280" y="31.5" font-family="Consolas, Liberation Mono, monospace" font-weight="bold" font-size="14" fill="#fff">AGENTS.md</text>
+  <path d="M367 32 379 20m-10 0h10v10" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

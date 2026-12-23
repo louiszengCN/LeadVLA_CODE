@@ -1,0 +1,43 @@
+{
+  "episode_count": 108,
+  "episodes_by_tier": {
+    "Core": 36,
+    "E": 36,
+    "C": 36
+  },
+  "episodes_by_cell": {
+    "M-N": 24,
+    "S-N": 12,
+    "M-E": 24,
+    "S-E": 12,
+    "S-C": 12,
+    "M-C": 24
+  },
+  "maps": {
+    "Town01": 17,
+    "Town02": 5,
+    "Town10HD_Opt": 12,
+    "Town03": 17,
+    "Town04": 5,
+    "Town05": 21,
+    "Town06": 18,
+    "Town07": 13
+  },
+  "route_shapes": {
+    "straight": 27,
+    "single_turn": 41,
+    "s_turn": 19,
+    "multi_turn": 8,
+    "u_turn": 13
+  },
+  "behavior_packs": {
+    "mild_lag": 11,
+    "steady_track": 32,
+    "stop_recover": 9,
+    "gradual_slowdown": 4,
+    "pace_change": 14,
+    "pause_hesitate": 14,
+    "presence_reacquire": 13,
+    "referential_lateral": 11
+  }
+}

@@ -1,0 +1,74 @@
+run_id: leadvla_v3_main
+run_root_dir: runs
+seed: 42
+version_id: "0.21"
+
+framework:
+  name: QwenLeadVLA_v3
+  qwenvl:
+    base_vlm: models/Qwen3-VL-2B-Instruct
+    attn_implementation: sdpa
+  action_model:
+    action_dim: 3
+    action_model_type: MLP
+    action_horizon: 24
+  v3:
+    scale_hidden_dim: 512
+    stop_scale_max: 0.15
+    slow_scale_max: 0.75
+    residual_limits: null
+    composer:
+      nominal_speed_mps: 0.75
+      trajectory_dt: 0.2
+      acceleration_mps2: 0.5
+      deceleration_mps2: 0.6
+      prepend_robot_origin: true
+    loss_weights:
+      waypoint: 1.0
+      scale: 1.0
+      residual_supervision: 1.0
+      residual_norm: 0.001
+      residual_smooth: 0.02
+
+datasets:
+  vla_data:
+    roots: []
+    split_manifest: null
+    splits:
+      - train
+    allow_pilot: false
+    horizon: 24
+    num_history_frames: 5
+    history_window: 31
+    obs_image_size: 384
+    per_device_batch_size: 4
+    num_workers: 8
+    setup_fraction: 0.25
+    samples_per_epoch: null
+    validate_max_frames_per_episode: 64
+
+trainer:
+  max_train_steps: 10000
+  num_warmup_steps: 200
+  save_interval: 2000
+  save_final: true
+  logging_frequency: 20
+  gradient_accumulation_steps: 1
+  gradient_clipping: 1.0
+  mixed_precision: bf16
+  gradient_checkpointing: true
+  freeze_modules: qwen_vl_interface.model.model.visual
+  pretrained_checkpoint: null
+  pretrained_modules:
+    - qwen_vl_interface
+  learning_rate:
+    base: 2.5e-5
+    qwen_vl_interface: 2.0e-5
+    action_model: 1.0e-5
+    scale_head: 1.0e-4
+  lr_scheduler_type: constant
+  scheduler_specific_kwargs: {}
+  optimizer:
+    betas: [0.9, 0.95]
+    eps: 1.0e-8
+    weight_decay: 1.0e-8

@@ -1,0 +1,235 @@
+{
+  "schema_version": 2,
+  "seed": 771095952,
+  "policy_id": "mild_lag",
+  "formation": "near-right",
+  "target_gap_m": 1.4694,
+  "target_bearing_deg": -20.2723,
+  "side_sign": -1,
+  "initial_gap_m": 0.75,
+  "initial_robot_lateral_m": 0.0,
+  "follower_progress_m": 1.5,
+  "lead": {
+    "duration_s": 24.0,
+    "nominal_speed_mps": 0.75,
+    "follower_start_delay_s": 0.0,
+    "follower_lag_speed_mps": 0.5813,
+    "follower_catch_up_speed_mps": 1.028,
+    "follower_track_gain": 0.6,
+    "follower_catch_up_gain": 1.0,
+    "follower_acceleration_mps2": 0.3517,
+    "follower_deceleration_mps2": 0.851,
+    "schedule": [
+      [
+        0.0,
+        "TRACK",
+        0.75
+      ],
+      [
+        4.0,
+        "STOP",
+        0.0
+      ],
+      [
+        13.0,
+        "CATCH_UP"
+      ],
+      [
+        17.0,
+        "TRACK",
+        0.75
+      ]
+    ],
+    "completion": {
+      "mode": "route_end",
+      "max_duration_s": 230,
+      "end_margin_m": 1.0,
+      "robot_goal_tolerance_m": 1.0,
+      "target_goal_tolerance_m": 1.0,
+      "target_goal_progress_offset_m": 2.45,
+      "terminal_hold_s": 0.5,
+      "terminal_wait_timeout_s": 3.0,
+      "terminal_distance_range_m": [
+        0.9,
+        2.0
+      ],
+      "terminal_reasonable_distance_range_m": [
+        0.8,
+        4.0
+      ],
+      "terminal_bearing_tolerance_deg": 10.0
+    }
+  },
+  "episode_id": "episode_045",
+  "presence_scenario": "normal_visible",
+  "map": "Town04",
+  "data_split": "benchmark",
+  "route_id": "route_023",
+  "route_family_id": "family_023",
+  "route_shape": "single_turn",
+  "route_closed": false,
+  "route_length_m": 42.4135,
+  "route_hash": "dad0bc95c4624844ef37a55c30501153cfe44a7d7190b6aff8bc619d4ae04d86",
+  "path_lateral_sign": 1,
+  "formation_window_m": [
+    1.85,
+    42.4
+  ],
+  "required_route_span_m": 42.4135,
+  "closed_cross_seam": false,
+  "render_spec_version": 2,
+  "follower_blueprint_id": "walker.pedestrian.0006",
+  "config_overrides": {
+    "multiperson": {
+      "enabled": false,
+      "target": {
+        "blueprint_id": "walker.pedestrian.0006",
+        "description_index": 8
+      },
+      "distractor": {
+        "blueprint_id": "walker.pedestrian.0003",
+        "description_index": 1
+      },
+      "counterfactual": {
+        "pair_id": "pair_029",
+        "target_slot": "A"
+      },
+      "dynamic_lateral_formation": false,
+      "initial_longitudinal_offset_m": -1.6,
+      "initial_lateral_offset_m": 0.0,
+      "minimum_spawn_distance_m": 1.0,
+      "distractor_follow_back_m": 1.4694,
+      "distractor_behavior": {
+        "mode": "steady_track"
+      }
+    },
+    "target_loss": {
+      "enabled": false,
+      "behavior_variant": null,
+      "scripted_exit_only_for_control": true
+    },
+    "static_obstacles": {
+      "enabled": true,
+      "catalog": "assets/static_obstacle_catalog_v1.json",
+      "mode": "scene",
+      "layout_seed": 771095952,
+      "obstacle_inflate_m": 0.25,
+      "corridor_half_width_m": 3.0,
+      "curve_maximum_curvature_rad_m": 1.25,
+      "center_progress_m": 23.2067,
+      "modes": {
+        "scene": {
+          "type": "fixed_scene",
+          "detour_side": 1,
+          "prop_asset_ids": [
+            "ood_construction_cone",
+            "ood_barrel",
+            "ood_plastic_chair",
+            "ood_box",
+            "ood_trash_can",
+            "bin",
+            "ood_construction_cone",
+            "ood_barrel",
+            "ood_plastic_chair",
+            "ood_box"
+          ],
+          "prop_progress_offsets_m": [
+            -15.2067,
+            -11.8275,
+            -8.4482,
+            -5.0689,
+            -1.6896,
+            1.6896,
+            5.0689,
+            8.4482,
+            11.8275,
+            15.2067
+          ],
+          "prop_lateral_offsets_m": [
+            0.95,
+            -0.85,
+            1.15,
+            -1.05,
+            0.7,
+            -1.2,
+            0.85,
+            -0.75,
+            1.1,
+            -0.95
+          ],
+          "crowd_blueprint_ids": [],
+          "crowd_progress_offsets_m": [],
+          "crowd_lateral_offsets_m": [],
+          "detour_half_span_m": 17.2067,
+          "bypass_lateral_m": 1.45
+        }
+      },
+      "layout_parameters": {
+        "layout_seed": 771095952
+      }
+    },
+    "target_switch": {
+      "enabled": false
+    }
+  },
+  "camera_override": {
+    "profile": "g1_d455_head_top_mesh_safe_v3",
+    "calibration_status": "configured",
+    "mesh_clearance_m": 0.05,
+    "back_min_rear_offset_m": 0.24,
+    "front": {
+      "x_m": 0.0668,
+      "y_m": -0.0377,
+      "root_relative_z_m": 1.0659,
+      "pitch_deg": -0.7677,
+      "yaw_deg": -2.8972,
+      "roll_deg": 0.9341,
+      "width": 640,
+      "height": 480,
+      "fov_deg": 75.5095,
+      "z_m": 1.0659
+    },
+    "back": {
+      "x_m": -0.2735,
+      "y_m": -0.025,
+      "root_relative_z_m": 1.0659,
+      "pitch_deg": -6.6453,
+      "yaw_deg": 179.3018,
+      "roll_deg": -2.6117,
+      "width": 640,
+      "height": 480,
+      "fov_deg": 77.1039,
+      "z_m": 1.0659
+    }
+  },
+  "weather_profile_id": "clear_midday",
+  "weather": {
+    "cloudiness": 5.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": 35.0,
+    "sun_altitude_angle": 70.0,
+    "fog_density": 0.0,
+    "fog_distance": 1000.0,
+    "wetness": 0.0
+  },
+  "leadbench": {
+    "benchmark_id": "leadbench_108",
+    "evaluation_group_id": "scene_043",
+    "start_mode": "direct_formation",
+    "people_condition": "S",
+    "route_condition": "C",
+    "difficulty_cell": "S-C",
+    "follower_reference_mode": "fixed_route",
+    "obstacle_actor_count": 10,
+    "robot_controller_nominal_speed_mps": 1.1,
+    "collision_graze_policy": {
+      "minimum_qualified_penetration_m": 0.12,
+      "maximum_consecutive_frames": 20
+    },
+    "stationary_bystander_count": 0,
+    "terminal_contract": "joint_physical_goal_reasonable_distance_v3"
+  },
+  "spec_sha256": "c4dfc3c39d9b853049f28e3dfc02852dde6876167b161b33062de2dfb1cd95e8"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "scale": {
+    "wait_max": 0.15,
+    "lead_min": 0.75
+  },
+  "rf": {
+    "stationary_threshold_m": 0.05,
+    "success_distance_m": 0.5,
+    "backward_tolerance_m": 0.05,
+    "minimum_valid_coverage": 0.1
+  },
+  "trs": {
+    "default_grace_s": 0.5,
+    "minimum_correct_fraction": 0.6,
+    "maximum_reaction_inferences": 5,
+    "fallback_max_reaction_latency_s": 2.0
+  },
+  "scs": {
+    "near_distance_range_m": [0.9, 2.0],
+    "far_distance_range_m": [2.7, 3.7],
+    "center_bearing_tolerance_deg": 12.0,
+    "side_bearing_tolerance_deg": 10.0
+  },
+  "lsr": {
+    "contract_version": "joint_physical_goal_reasonable_distance_v3",
+    "terminal_hold_s": 0.5,
+    "target_goal_tolerance_m": 1.0,
+    "terminal_distance_slack_m": 0.75,
+    "terminal_minimum_distance_m": 0.8,
+    "terminal_maximum_distance_m": 4.0,
+    "l1_terminal_distance_range_m": [0.8, 4.0],
+    "l1_terminal_bearing_tolerance_deg": 35.0,
+    "minimum_rf": 0.8,
+    "minimum_trs": 0.8,
+    "minimum_scs": 0.8
+  },
+  "collision": {
+    "maximum_consecutive_geometry_collision_frames": 20,
+    "minimum_normal_impulse": 1.0,
+    "ignored_actor_type_prefixes": ["static.road", "static.sidewalk"]
+  }
+}

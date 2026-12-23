@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "carla": {
+    "root": "runtime/CARLA",
+    "executable": "CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping",
+    "executable_prefix_arguments": [
+      "CarlaUE4"
+    ],
+    "display": null,
+    "vulkan_icd": "/etc/vulkan/icd.d/nvidia_icd.json",
+    "engine_ini_template": "configs/carla_engine.ini",
+    "launch_with_pty": false,
+    "server_lifecycle": "suite",
+    "restart_cooldown_seconds": 8.0,
+    "inter_episode_cooldown_seconds": 0,
+    "server_start_attempts": 3,
+    "startup_timeout_seconds": 90,
+    "episode_timeout_seconds": 1800
+  },
+  "automatic_validation": {
+    "minimum_free_disk_gb": 25.0,
+    "sample_frames": 12,
+    "minimum_rgb_std": 3.0,
+    "minimum_rgb_mean": 2.0,
+    "maximum_rgb_mean": 253.0,
+    "maximum_duplicate_ratio": 0.5
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "schema_version": 2,
+  "seed": 260817,
+  "policy_id": "referential_lateral",
+  "formation": "far-right",
+  "target_gap_m": 3.2,
+  "target_bearing_deg": -20.0,
+  "side_sign": -1,
+  "initial_gap_m": 0.75,
+  "initial_robot_lateral_m": 0.0,
+  "follower_progress_m": 1.0,
+  "lead": {
+    "duration_s": 135.0,
+    "nominal_speed_mps": 1.05,
+    "follower_start_delay_s": 0.0,
+    "follower_lag_speed_mps": 0.35,
+    "follower_catch_up_speed_mps": 1.35,
+    "follower_track_gain": 0.6,
+    "follower_catch_up_gain": 1.0,
+    "follower_acceleration_mps2": 0.55,
+    "follower_deceleration_mps2": 1.0,
+    "completion": {
+      "end_margin_m": 1.25,
+      "max_duration_s": 160.0,
+      "robot_goal_tolerance_m": 1.0,
+      "target_goal_tolerance_m": 1.0,
+      "terminal_hold_s": 0.5,
+      "terminal_wait_timeout_s": 3.0,
+      "terminal_distance_range_m": [
+        2.6,
+        3.8000000000000003
+      ],
+      "terminal_reasonable_distance_range_m": [
+        0.8,
+        4.0
+      ],
+      "terminal_bearing_tolerance_deg": 10.0,
+      "mode": "route_end",
+      "target_goal_progress_offset_m": 3.2
+    },
+    "schedule": [
+      [
+        0.0,
+        "TRACK",
+        1.05
+      ],
+      [
+        6.0,
+        "LAG",
+        0.2
+      ],
+      [
+        13.0,
+        "CATCH_UP",
+        1.3
+      ],
+      [
+        17.0,
+        "TRACK",
+        1.05
+      ],
+      [
+        21.0,
+        "STOP",
+        0.0
+      ],
+      [
+        25.0,
+        "CATCH_UP",
+        1.3
+      ],
+      [
+        29.0,
+        "TRACK",
+        1.05
+      ],
+      [
+        31.0,
+        "CATCH_UP",
+        1.35
+      ],
+      [
+        33.0,
+        "TARGET_EXIT_RETURN",
+        1.05
+      ]
+    ]
+  },
+  "episode_id": "episode_060",
+  "map": "Town05",
+  "data_split": "benchmark",
+  "route_id": "route_030",
+  "route_family_id": "family_030",
+  "route_shape": "single_turn",
+  "route_closed": false,
+  "route_length_m": 43.3354,
+  "route_hash": "dcc6ecee30280ac93fe2604bf47ef508d9055f6a787921c80f3171d0dc39e174",
+  "path_lateral_sign": 0,
+  "formation_window_m": [
+    0.0,
+    43.3354
+  ],
+  "required_route_span_m": 43.3354,
+  "closed_cross_seam": false,
+  "render_spec_version": 2,
+  "follower_blueprint_id": "walker.pedestrian.0005",
+  "config_overrides": {
+    "multiperson": {
+      "enabled": true,
+      "target": {
+        "blueprint_id": "walker.pedestrian.0005",
+        "description_index": 0
+      },
+      "distractor": {
+        "blueprint_id": "walker.pedestrian.0024",
+        "description_index": 0
+      },
+      "counterfactual": {
+        "pair_id": "pair_034",
+        "target_slot": "A"
+      },
+      "dynamic_lateral_formation": true,
+      "initial_longitudinal_offset_m": -0.65,
+      "minimum_spawn_distance_m": 0.8,
+      "distractor_follow_back_m": 3.2,
+      "distractor_behavior": {
+        "mode": "steady_track"
+      },
+      "initial_lateral_offset_m": -1.1647047496518474,
+      "initial_lateral_offset_by_formation_m": {
+        "right": -1.1647047496518474
+      },
+      "distractor_track_gain": 1.2,
+      "distractor_max_speed_mps": 1.35,
+      "distractor_speed_amplitude": 0.0,
+      "path_lateral_offset_m": 0.0,
+      "path_lateral_offset_by_formation_m": {
+        "right": 0.0
+      }
+    },
+    "target_loss": {
+      "enabled": true,
+      "behavior_variant": "exit_return",
+      "target_exit": {
+        "direction_sign": 1.0,
+        "lock_direction_sign": true,
+        "lateral_speed_mps": 0.75,
+        "max_lateral_offset_m": 1.4,
+        "near_max_lateral_offset_m": 2.0,
+        "far_max_lateral_offset_m": 1.1,
+        "outward_duration_s": 2.0,
+        "offscreen_hold_s": 2.0,
+        "return_speed_mps": 1.3,
+        "rejoin_gap_tolerance_m": 0.15
+      },
+      "ignore_static_occlusion_for_control": true,
+      "scripted_exit_only_for_control": true
+    },
+    "static_obstacles": {
+      "enabled": false
+    },
+    "target_switch": {
+      "enabled": false
+    },
+    "reaction": {
+      "ema_tau_s": 0.2,
+      "keep_drift_m": 0.12,
+      "stop_drift_m": 0.55,
+      "persistence_s": 0.2,
+      "acceleration_mps2": 1.2,
+      "deceleration_mps2": 2.0
+    }
+  },
+  "camera_override": {
+    "profile": "g1_d455_head_top_mesh_safe_v3",
+    "calibration_status": "configured",
+    "mesh_clearance_m": 0.05,
+    "back_min_rear_offset_m": 0.24,
+    "front": {
+      "x_m": 0.05,
+      "y_m": 0.0,
+      "root_relative_z_m": 1.08,
+      "pitch_deg": -3.0,
+      "yaw_deg": 0.0,
+      "roll_deg": 0.0,
+      "width": 640,
+      "height": 480,
+      "fov_deg": 79.0,
+      "z_m": 1.08
+    },
+    "back": {
+      "x_m": -0.28,
+      "y_m": 0.0,
+      "root_relative_z_m": 1.08,
+      "pitch_deg": -7.0,
+      "yaw_deg": 180.0,
+      "roll_deg": 0.0,
+      "width": 640,
+      "height": 480,
+      "fov_deg": 79.0,
+      "z_m": 1.08
+    }
+  },
+  "weather_profile_id": "clear_midday",
+  "weather": {
+    "cloudiness": 5.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": 35.0,
+    "sun_altitude_angle": 70.0,
+    "fog_density": 0.0,
+    "fog_distance": 1000.0,
+    "wetness": 0.0
+  },
+  "leadbench": {
+    "benchmark_id": "leadbench_108",
+    "evaluation_group_id": "scene_053",
+    "level": "L2",
+    "difficulty_cell": "M-N",
+    "start_mode": "direct_formation",
+    "expected_lead_start_progress_m": 4.2,
+    "goal_progress_delta_m": 37.8854,
+    "behavior_program_id": "referential_lateral",
+    "behavior_event_count": 8,
+    "dynamic_lateral": true,
+    "target_loss_reacquire": true,
+    "distractor_exit_return": false,
+    "obstacle_actor_count": 0,
+    "obstacle_prop_count": 0,
+    "obstacle_crowd_count": 0,
+    "behavior_pack_id": "referential_lateral",
+    "atomic_behaviors": [
+      "persistent_lag",
+      "lateral_drift",
+      "crossing",
+      "distractor_stop",
+      "distractor_exit_return"
+    ],
+    "observability": "crossing",
+    "presence_variant": "normal_visible",
+    "allowed_target_loss": true,
+    "target_loss_allowed_intervals_s": [
+      [
+        35.0,
+        44.0
+      ]
+    ],
+    "people_condition": "M",
+    "route_condition": "N",
+    "terminal_contract": "joint_physical_goal_reasonable_distance_v3"
+  },
+  "formation_valid_intervals_s": [
+    [
+      0.6,
+      6.0
+    ],
+    [
+      17.0,
+      21.0
+    ],
+    [
+      29.0,
+      31.0
+    ],
+    [
+      44.0,
+      160.0
+    ]
+  ],
+  "formation_excluded_planner_states": [],
+  "presence_scenario": "normal_visible",
+  "spec_sha256": "26b5f679a6b9a5578fdf4e36344342f6d451042d3ef0309570a14a64fa8acea7"
+}

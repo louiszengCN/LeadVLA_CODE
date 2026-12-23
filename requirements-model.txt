@@ -1,0 +1,14 @@
+-r requirements.txt
+transformers==4.57.0
+accelerate==1.5.2
+huggingface-hub==0.36.2
+qwen-vl-utils==0.0.14
+av==12.3.0
+rich==14.3.3
+einops==0.8.2
+numpy==2.2.6
+opencv-python-headless==4.11.0.86
+scipy==1.15.3
+Pillow==12.1.1
+safetensors==0.7.0
+omegaconf==2.3.0

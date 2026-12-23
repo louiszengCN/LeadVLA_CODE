@@ -1,0 +1,94 @@
+defaults: config_v3_main.yaml
+
+run_id: leadvla_t1
+run_root_dir: runs
+
+framework:
+  name: QwenLeadVLA_v3_5
+  qwenvl:
+    base_vlm: models/Qwen3-VL-2B-Instruct
+    attn_implementation: sdpa
+  v3_5:
+    fusion_mode: residual_lateral_formation
+    auxiliary_hidden_dim: 256
+    auxiliary_loss_scale: 0.25
+    loss_weights:
+      bbox: 1.0
+      lateral: 0.5
+      distance: 0.5
+      observation: 0.5
+      motion: 0.5
+      formation: 0.5
+
+datasets:
+  vla_data:
+    roots: []
+    split_manifest: data/episode_split_manifest.json
+    splits:
+      - train
+    contract_mode: strict
+    allow_pilot: false
+    obs_image_size: 384
+    per_device_batch_size: 4
+    num_workers: 8
+    sampler: v3_5_balanced
+    samples_per_epoch: null
+    skip_runtime_validation: false
+    validate_max_frames_per_episode: null
+    v3_5_sampler:
+      ensure_full_coverage: true
+      extra_sample_fraction: 0.50
+      base_weight: 0.35
+      max_weight_ratio: 16.0
+      dimension_strengths:
+        decision: 1.0
+        observation: 0.65
+        motion: 0.80
+        formation: 0.10
+        target_slot: 0.20
+        feature: 0.10
+        target_presence: 0.50
+        history_presence: 0.65
+        stop_cause: 0.75
+        lateral: 0.20
+        distance: 0.20
+        bbox_area: 0.45
+      ignored_labels:
+        decision: [setup]
+        target_presence: [TARGET_VISIBLE]
+        history_presence: [TARGET_VISIBLE_IN_HISTORY]
+        stop_cause: [NOT_STOP]
+
+trainer:
+  max_train_steps: 10000
+  num_warmup_steps: 300
+  save_interval: 1000
+  save_final: true
+  logging_frequency: 20
+  gradient_accumulation_steps: 1
+  gradient_clipping: 1.0
+  mixed_precision: bf16
+  gradient_checkpointing: true
+  freeze_modules: qwen_vl_interface.model.model.visual
+  pretrained_checkpoint: null
+  pretrained_modules:
+    - qwen_vl_interface
+    - action_model
+    - scale_head
+  validation:
+    enabled: true
+    splits:
+      - val
+    interval_steps: 1000
+    max_batches: null
+    per_device_batch_size: 4
+    num_workers: 8
+    selection_metric: val_total_loss
+    selection_mode: min
+    save_best: true
+  learning_rate:
+    base: 2.5e-5
+    qwen_vl_interface: 2.0e-5
+    action_model: 1.0e-5
+    scale_head: 1.0e-4
+    auxiliary_heads: 1.0e-4

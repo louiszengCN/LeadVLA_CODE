@@ -1,0 +1,313 @@
+{
+  "schema_version": 2,
+  "seed": 260824,
+  "policy_id": "presence_reacquire",
+  "formation": "far-right",
+  "target_gap_m": 3.2,
+  "target_bearing_deg": -20.0,
+  "side_sign": -1,
+  "initial_gap_m": 0.75,
+  "initial_robot_lateral_m": 0.0,
+  "follower_progress_m": 1.0,
+  "lead": {
+    "duration_s": 135.0,
+    "nominal_speed_mps": 1.05,
+    "follower_start_delay_s": 0.0,
+    "follower_lag_speed_mps": 0.35,
+    "follower_catch_up_speed_mps": 1.35,
+    "follower_track_gain": 0.6,
+    "follower_catch_up_gain": 1.0,
+    "follower_acceleration_mps2": 0.55,
+    "follower_deceleration_mps2": 1.0,
+    "completion": {
+      "end_margin_m": 1.25,
+      "max_duration_s": 160.0,
+      "robot_goal_tolerance_m": 1.0,
+      "target_goal_tolerance_m": 1.0,
+      "terminal_hold_s": 0.5,
+      "terminal_wait_timeout_s": 3.0,
+      "terminal_distance_range_m": [
+        2.6,
+        3.8000000000000003
+      ],
+      "terminal_reasonable_distance_range_m": [
+        0.8,
+        4.0
+      ],
+      "terminal_bearing_tolerance_deg": 10.0,
+      "mode": "route_end",
+      "target_goal_progress_offset_m": 3.2
+    },
+    "schedule": [
+      [
+        0.0,
+        "TRACK",
+        1.05
+      ],
+      [
+        6.0,
+        "STOP",
+        0.0
+      ],
+      [
+        11.0,
+        "CATCH_UP",
+        1.25
+      ],
+      [
+        15.0,
+        "TRACK",
+        1.05
+      ],
+      [
+        17.0,
+        "CATCH_UP",
+        1.35
+      ],
+      [
+        19.0,
+        "TARGET_EXIT_RETURN",
+        1.05
+      ]
+    ]
+  },
+  "episode_id": "episode_085",
+  "map": "Town07",
+  "data_split": "benchmark",
+  "route_id": "route_040",
+  "route_family_id": "family_040",
+  "route_shape": "s_turn",
+  "route_closed": false,
+  "route_length_m": 59.8324,
+  "route_hash": "69b5969015b7bf6241552143f76ac529697062f79cfecfbefded87f59ae45e4a",
+  "path_lateral_sign": 0,
+  "formation_window_m": [
+    0.0,
+    59.8324
+  ],
+  "required_route_span_m": 59.8324,
+  "closed_cross_seam": false,
+  "render_spec_version": 2,
+  "follower_blueprint_id": "walker.pedestrian.0005",
+  "config_overrides": {
+    "multiperson": {
+      "enabled": false,
+      "target": {
+        "blueprint_id": "walker.pedestrian.0005",
+        "description_index": 0
+      },
+      "distractor": {
+        "blueprint_id": "walker.pedestrian.0024",
+        "description_index": 0
+      },
+      "counterfactual": {
+        "pair_id": "pair_043",
+        "target_slot": "A"
+      },
+      "dynamic_lateral_formation": false,
+      "initial_longitudinal_offset_m": -0.65,
+      "minimum_spawn_distance_m": 0.8,
+      "distractor_follow_back_m": 3.2,
+      "distractor_behavior": {
+        "mode": "hold_position"
+      },
+      "initial_lateral_offset_m": -1.1647047496518474,
+      "initial_lateral_offset_by_formation_m": {
+        "right": -1.1647047496518474
+      },
+      "distractor_track_gain": 1.2,
+      "distractor_max_speed_mps": 1.35,
+      "distractor_speed_amplitude": 0.0,
+      "path_lateral_offset_m": 0.0,
+      "path_lateral_offset_by_formation_m": {
+        "right": 0.0
+      }
+    },
+    "target_loss": {
+      "enabled": true,
+      "behavior_variant": "exit_return",
+      "target_exit": {
+        "direction_sign": 1.0,
+        "lock_direction_sign": true,
+        "lateral_speed_mps": 0.75,
+        "max_lateral_offset_m": 1.4,
+        "near_max_lateral_offset_m": 2.0,
+        "far_max_lateral_offset_m": 1.1,
+        "outward_duration_s": 2.0,
+        "offscreen_hold_s": 2.0,
+        "return_speed_mps": 1.3,
+        "rejoin_gap_tolerance_m": 0.15
+      },
+      "ignore_static_occlusion_for_control": true,
+      "scripted_exit_only_for_control": true
+    },
+    "static_obstacles": {
+      "enabled": true,
+      "catalog": "assets/static_obstacle_catalog_v1.json",
+      "mode": "scene",
+      "layout_seed": 260824,
+      "obstacle_inflate_m": 0.8,
+      "curve_maximum_curvature_rad_m": 1.25,
+      "center_progress_m": 37.1662,
+      "modes": {
+        "scene": {
+          "type": "fixed_scene",
+          "detour_side": 1,
+          "prop_asset_ids": [
+            "vending_machine",
+            "bench",
+            "ood_box",
+            "street_barrier",
+            "ood_chain_barrier",
+            "shopping_cart",
+            "bench",
+            "ood_trash_can",
+            "shopping_cart",
+            "ood_plastic_chair"
+          ],
+          "prop_progress_offsets_m": [
+            -19.1662,
+            -14.907,
+            -10.6479,
+            -6.3887,
+            -2.1296,
+            2.1296,
+            6.3888,
+            10.6479,
+            14.9071,
+            19.1662
+          ],
+          "prop_lateral_offsets_m": [
+            0.2322,
+            1.2374,
+            -2.9718,
+            0.0697,
+            1.6507,
+            -1.4316,
+            0.038,
+            -1.8681,
+            0.3975,
+            -1.4779
+          ],
+          "crowd_blueprint_ids": [],
+          "crowd_progress_offsets_m": [],
+          "crowd_lateral_offsets_m": [],
+          "detour_half_span_m": 21.6662,
+          "bypass_lateral_m": 1.3
+        }
+      },
+      "layout_parameters": {
+        "layout_seed": 260824
+      }
+    },
+    "target_switch": {
+      "enabled": false
+    },
+    "reaction": {
+      "ema_tau_s": 0.2,
+      "keep_drift_m": 0.12,
+      "stop_drift_m": 0.55,
+      "persistence_s": 0.2,
+      "acceleration_mps2": 1.2,
+      "deceleration_mps2": 2.0
+    }
+  },
+  "camera_override": {
+    "profile": "g1_d455_head_top_mesh_safe_v3",
+    "calibration_status": "configured",
+    "mesh_clearance_m": 0.05,
+    "back_min_rear_offset_m": 0.24,
+    "front": {
+      "x_m": 0.05,
+      "y_m": 0.0,
+      "root_relative_z_m": 1.08,
+      "pitch_deg": -3.0,
+      "yaw_deg": 0.0,
+      "roll_deg": 0.0,
+      "width": 640,
+      "height": 480,
+      "fov_deg": 79.0,
+      "z_m": 1.08
+    },
+    "back": {
+      "x_m": -0.28,
+      "y_m": 0.0,
+      "root_relative_z_m": 1.08,
+      "pitch_deg": -7.0,
+      "yaw_deg": 180.0,
+      "roll_deg": 0.0,
+      "width": 640,
+      "height": 480,
+      "fov_deg": 79.0,
+      "z_m": 1.08
+    }
+  },
+  "weather_profile_id": "clear_midday",
+  "weather": {
+    "cloudiness": 5.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": 35.0,
+    "sun_altitude_angle": 70.0,
+    "fog_density": 0.0,
+    "fog_distance": 1000.0,
+    "wetness": 0.0
+  },
+  "leadbench": {
+    "benchmark_id": "leadbench_108",
+    "evaluation_group_id": "scene_056",
+    "level": "L2",
+    "difficulty_cell": "S-C",
+    "start_mode": "direct_formation",
+    "expected_lead_start_progress_m": 4.2,
+    "goal_progress_delta_m": 54.3824,
+    "behavior_program_id": "presence_reacquire",
+    "behavior_event_count": 5,
+    "dynamic_lateral": false,
+    "target_loss_reacquire": true,
+    "distractor_exit_return": false,
+    "obstacle_actor_count": 10,
+    "obstacle_prop_count": 10,
+    "obstacle_crowd_count": 0,
+    "behavior_pack_id": "presence_reacquire",
+    "atomic_behaviors": [
+      "stationary_fall_behind",
+      "temporary_occlusion",
+      "target_exit",
+      "target_reacquire"
+    ],
+    "observability": "occluded_or_leave_and_return",
+    "presence_variant": "target_absent_distractor_visible",
+    "allowed_target_loss": true,
+    "target_loss_allowed_intervals_s": [
+      [
+        21.0,
+        30.0
+      ]
+    ],
+    "people_condition": "S",
+    "route_condition": "C",
+    "terminal_contract": "joint_physical_goal_reasonable_distance_v3"
+  },
+  "formation_valid_intervals_s": [
+    [
+      0.6,
+      6.0
+    ],
+    [
+      15.0,
+      17.0
+    ],
+    [
+      30.0,
+      160.0
+    ]
+  ],
+  "formation_excluded_planner_states": [
+    "APPROACH_OBSTACLE",
+    "REJOIN_PATH"
+  ],
+  "presence_scenario": "target_absent_distractor_visible",
+  "spec_sha256": "755f075d85471c99d6c0edca117ba230ec7d8c2a41d70706cfe73ee5ae703464"
+}

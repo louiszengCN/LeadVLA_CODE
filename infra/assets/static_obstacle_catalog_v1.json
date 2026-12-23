@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "bench": {
+      "blueprint_id": "static.prop.bench01",
+      "half_extents_m": [0.772025, 0.367925, 0.484873],
+      "bbox_location_m": [-0.002275, 0.026821, 0.472153],
+      "everyday_context": "public seating"
+    },
+    "bin": {
+      "blueprint_id": "static.prop.bin",
+      "half_extents_m": [0.274102, 0.319079, 0.529552],
+      "bbox_location_m": [0.0, 0.0, 0.534873],
+      "everyday_context": "public waste bin"
+    },
+    "shopping_cart": {
+      "blueprint_id": "static.prop.shoppingcart",
+      "half_extents_m": [0.334701, 0.603774, 0.539654],
+      "bbox_location_m": [-0.161035, 0.579994, -0.539653],
+      "everyday_context": "shopping cart"
+    },
+    "street_barrier": {
+      "blueprint_id": "static.prop.streetbarrier",
+      "half_extents_m": [0.607454, 0.185839, 0.534582],
+      "bbox_location_m": [0.0, 0.0, 0.534795],
+      "everyday_context": "temporary maintenance barrier"
+    },
+    "vending_machine": {
+      "blueprint_id": "static.prop.vendingmachine",
+      "half_extents_m": [0.436444, 0.551022, 1.054119],
+      "bbox_location_m": [-0.048682, 0.0, 0.980059],
+      "everyday_context": "vending machine"
+    },
+    "storage_container": {
+      "blueprint_id": "static.prop.container",
+      "half_extents_m": [0.965916, 0.506217, 0.857122],
+      "bbox_location_m": [0.0, 1.101277, 0.857124],
+      "everyday_context": "sidewalk storage container"
+    },
+    "ood_construction_cone": {
+      "blueprint_id": "static.prop.constructioncone",
+      "half_extents_m": [0.172035, 0.172035, 0.292885],
+      "bbox_location_m": [0.0, 0.0, 0.292886],
+      "everyday_context": "OOD construction cone"
+    },
+    "ood_barrel": {
+      "blueprint_id": "static.prop.barrel",
+      "half_extents_m": [0.229808, 0.235718, 0.403373],
+      "bbox_location_m": [0.011973, 0.0, 0.403374],
+      "everyday_context": "OOD maintenance barrel"
+    },
+    "ood_box": {
+      "blueprint_id": "static.prop.box01",
+      "half_extents_m": [0.326098, 0.326098, 0.345773],
+      "bbox_location_m": [0.0, 0.0, 0.34022],
+      "everyday_context": "OOD cardboard box"
+    },
+    "ood_plastic_chair": {
+      "blueprint_id": "static.prop.plasticchair",
+      "half_extents_m": [0.365238, 0.375224, 0.635678],
+      "bbox_location_m": [0.0, 0.0, 0.635679],
+      "everyday_context": "OOD plastic chair"
+    },
+    "ood_chain_barrier": {
+      "blueprint_id": "static.prop.chainbarrier",
+      "half_extents_m": [0.747098, 0.119297, 0.444379],
+      "bbox_location_m": [0.627803, 0.0, 0.44438],
+      "everyday_context": "OOD chain barrier"
+    },
+    "ood_trash_can": {
+      "blueprint_id": "static.prop.trashcan01",
+      "half_extents_m": [0.317642, 0.283926, 0.424112],
+      "bbox_location_m": [0.0, 0.0, 0.424111],
+      "everyday_context": "OOD street trash can"
+    }
+  }
+}

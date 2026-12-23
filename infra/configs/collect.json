@@ -1,0 +1,215 @@
+{
+  "map": "Town02",
+  "fixed_delta_seconds": 0.1,
+  "route_id": "route_a_one_turn",
+  "camera": {
+    "profile": "g1_d455_head_top_mesh_safe_v3",
+    "calibration_status": "configured",
+    "mesh_clearance_m": 0.05,
+    "back_min_rear_offset_m": 0.24,
+    "front": {
+      "width": 640,
+      "height": 480,
+      "fov_deg": 79.0,
+      "x_m": 0.05,
+      "y_m": 0.0,
+      "z_m": 1.08,
+      "root_relative_z_m": 1.08,
+      "pitch_deg": -3.0,
+      "yaw_deg": 0.0,
+      "roll_deg": 0.0
+    },
+    "back": {
+      "width": 640,
+      "height": 480,
+      "fov_deg": 79.0,
+      "x_m": -0.28,
+      "y_m": 0.0,
+      "z_m": 1.08,
+      "root_relative_z_m": 1.08,
+      "pitch_deg": -7.0,
+      "yaw_deg": 180.0,
+      "roll_deg": 0.0
+    }
+  },
+  "third_camera": {
+    "width": 640,
+    "height": 480,
+    "fov_deg": 80.0,
+    "x_m": -4.0,
+    "y_m": 3.0,
+    "z_m": 6.0,
+    "pitch_deg": -38.0,
+    "yaw_deg": -37.0
+  },
+  "actors": {
+    "robot_blueprints": [
+      "walker.pedestrian.g1_unitree",
+      "walker.pedestrian.g1"
+    ],
+    "follower_blueprint": "walker.pedestrian.0005",
+    "spawn_z_m": 1.2,
+    "surface_z_m": 0.42,
+    "robot_ground_offsets_m": [
+      0.8,
+      1.1,
+      0.4,
+      0.1
+    ],
+    "follower_ground_offsets_m": [
+      0.2,
+      0.5,
+      0.0,
+      0.8
+    ]
+  },
+  "multiperson": {
+    "enabled": true,
+    "schema_version": 2,
+    "actor_catalog": "assets/actor_catalog_v1/actor_catalog.json",
+    "target": {
+      "blueprint_id": "walker.pedestrian.0005",
+      "description_index": 0
+    },
+    "distractor": {
+      "blueprint_id": "walker.pedestrian.0024",
+      "description_index": 0
+    },
+    "counterfactual": {
+      "pair_id": "demo",
+      "target_slot": "A"
+    },
+    "dynamic_lateral_formation": true,
+    "initial_longitudinal_offset_m": 1.05,
+    "initial_lateral_offset_m": 0.0,
+    "initial_lateral_offset_by_formation_m": {
+      "left": -0.382,
+      "right": 0.382
+    },
+    "minimum_spawn_distance_m": 1.0,
+    "path_lookahead_m": 0.8,
+    "person_a_lateral_center_m": 0.0,
+    "person_a_lateral_amplitude_m": 0.18,
+    "person_a_lateral_period_s": 8.0,
+    "distractor_follow_back_m": 1.0,
+    "distractor_track_gain": 0.8,
+    "distractor_max_speed_mps": 1.15,
+    "distractor_speed_amplitude": 0.05,
+    "distractor_speed_period_s": 9.0,
+    "distractor_lateral_amplitude_m": 0.18,
+    "distractor_lateral_period_s": 7.0,
+    "distractor_behavior": {
+      "mode": "steady_track",
+      "script_initial_longitudinal_offset_m": -1.6,
+      "target_separation_m": 1.6,
+      "separation_gain": 0.8,
+      "hold_position": {},
+      "pass_forward_exit": {
+        "lane_lateral_m": -2.15,
+        "lane_tolerance_m": 0.12,
+        "lane_shift_speed_mps": 0.65,
+        "pass_speed_mps": 1.1,
+        "ahead_distance_m": 6.0
+      },
+      "accompany_target": {
+        "longitudinal_separation_m": 1.6,
+        "lateral_offset_m": 0.0,
+        "exit_lateral_scale": -2.0
+      }
+    },
+    "avoidance": {
+      "comfort_distance_m": 0.8,
+      "hard_distance_m": 0.45,
+      "influence_distance_m": 1.5,
+      "pedestrian_strength": 0.55,
+      "robot_strength": 0.7,
+      "decay_m": 0.18,
+      "max_repulsion_mps": 0.65,
+      "max_speed_mps": 1.35,
+      "acceleration_mps2": 1.8
+    }
+  },
+  "target_loss": {
+    "enabled": false
+  },
+  "static_obstacles": {
+    "enabled": false
+  },
+  "setup": {
+    "follower_progress_m": 8.0,
+    "initial_gap_m": 1.49,
+    "initial_lateral_m": 0.0,
+    "initial_robot_lateral_m": 0.0,
+    "initial_robot_lateral_by_formation_m": {
+      "left": -0.542,
+      "right": 0.542
+    },
+    "near_target_m": 1.5,
+    "far_target_m": 3.2,
+    "near_tolerance_m": 0.2,
+    "far_tolerance_m": 0.3,
+    "center_max_bearing_deg": 5.0,
+    "center_target_tolerance_deg": 3.0,
+    "side_target_bearing_deg": 20.0,
+    "side_bearing_tolerance_deg": 3.0,
+    "side_min_bearing_deg": 15.0,
+    "side_max_bearing_deg": 25.0,
+    "max_duration_s": 10.0,
+    "max_speed_mps": 0.65,
+    "goal_tolerance_m": 0.12,
+    "transition_heading_tolerance_deg": 8.0,
+    "yaw_rate_deg_s": 45.0,
+    "qa_max_yaw_step_deg": 6.5,
+    "path_lookahead_m": 0.18,
+    "curve_samples": 81,
+    "lead_extension_m": 5.0
+  },
+  "lead": {
+    "duration_s": 12.0,
+    "nominal_speed_mps": 0.75,
+    "follower_start_delay_s": 0.6,
+    "follower_lag_speed_mps": 0.35,
+    "follower_catch_up_speed_mps": 1.05,
+    "follower_track_gain": 0.6,
+    "follower_catch_up_gain": 1.0,
+    "follower_acceleration_mps2": 0.55,
+    "follower_deceleration_mps2": 1.0,
+    "schedule": [
+      [
+        0.6,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "LAG"
+      ],
+      [
+        5.0,
+        "STOP"
+      ],
+      [
+        7.0,
+        "CATCH_UP"
+      ],
+      [
+        10.0,
+        "TRACK"
+      ]
+    ]
+  },
+  "reaction": {
+    "ema_tau_s": 0.5,
+    "keep_drift_m": 0.25,
+    "stop_drift_m": 1.25,
+    "persistence_s": 0.5,
+    "acceleration_mps2": 0.5,
+    "deceleration_mps2": 0.6
+  },
+  "trajectory": {
+    "horizon": 24,
+    "dt": 0.2
+  },
+  "formations": [
+    "near-left"
+  ]
+}

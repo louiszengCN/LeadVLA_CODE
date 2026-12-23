@@ -1,0 +1,300 @@
+{
+  "schema_version": 2,
+  "seed": 2089276323,
+  "policy_id": "gradual_slowdown",
+  "formation": "near-center",
+  "target_gap_m": 1.2307,
+  "target_bearing_deg": 0.0,
+  "side_sign": 0,
+  "initial_gap_m": 0.75,
+  "initial_robot_lateral_m": 0.0,
+  "follower_progress_m": 1.5,
+  "lead": {
+    "duration_s": 24.0,
+    "nominal_speed_mps": 0.75,
+    "follower_start_delay_s": 0.0,
+    "follower_lag_speed_mps": 0.5555,
+    "follower_catch_up_speed_mps": 0.862,
+    "follower_track_gain": 0.6,
+    "follower_catch_up_gain": 1.0,
+    "follower_acceleration_mps2": 0.3934,
+    "follower_deceleration_mps2": 0.2437,
+    "schedule": [
+      [
+        0.0,
+        "TRACK",
+        0.75
+      ],
+      [
+        8.041,
+        "LAG",
+        0.2188
+      ],
+      [
+        10.679,
+        "STOP",
+        0.0
+      ],
+      [
+        19.862,
+        "CATCH_UP",
+        0.862
+      ],
+      [
+        22.819,
+        "TRACK",
+        0.75
+      ],
+      [
+        23.819,
+        "LAG",
+        0.2188
+      ],
+      [
+        26.457,
+        "STOP",
+        0.0
+      ],
+      [
+        35.64,
+        "CATCH_UP",
+        0.862
+      ],
+      [
+        38.596,
+        "TRACK",
+        0.75
+      ],
+      [
+        39.596,
+        "LAG",
+        0.2188
+      ],
+      [
+        42.234,
+        "STOP",
+        0.0
+      ],
+      [
+        51.417,
+        "CATCH_UP",
+        0.862
+      ],
+      [
+        54.373,
+        "TRACK",
+        0.75
+      ],
+      [
+        55.373,
+        "LAG",
+        0.2188
+      ],
+      [
+        58.012,
+        "STOP",
+        0.0
+      ],
+      [
+        67.195,
+        "CATCH_UP",
+        0.862
+      ],
+      [
+        70.151,
+        "TRACK",
+        0.75
+      ]
+    ],
+    "completion": {
+      "mode": "route_end",
+      "max_duration_s": 285,
+      "end_margin_m": 1.0,
+      "robot_goal_tolerance_m": 1.0,
+      "target_goal_tolerance_m": 1.0,
+      "target_goal_progress_offset_m": 2.45,
+      "terminal_hold_s": 0.5,
+      "terminal_wait_timeout_s": 3.0,
+      "terminal_distance_range_m": [
+        0.9,
+        2.0
+      ],
+      "terminal_reasonable_distance_range_m": [
+        0.8,
+        4.0
+      ],
+      "terminal_bearing_tolerance_deg": 12.0
+    }
+  },
+  "episode_id": "episode_038",
+  "presence_scenario": "normal_visible",
+  "map": "Town01",
+  "data_split": "benchmark",
+  "route_id": "route_002",
+  "route_family_id": "family_002",
+  "route_shape": "multi_turn",
+  "route_closed": false,
+  "route_length_m": 56.1241,
+  "route_hash": "cd2f08f7e1e5ffefdbf2157c4d0d37b2e76e9f09f72ded744314797a7110e8a8",
+  "path_lateral_sign": 0,
+  "formation_window_m": [
+    0.05,
+    56.1
+  ],
+  "required_route_span_m": 56.1241,
+  "closed_cross_seam": false,
+  "render_spec_version": 2,
+  "follower_blueprint_id": "walker.pedestrian.0020",
+  "config_overrides": {
+    "multiperson": {
+      "enabled": false,
+      "target": {
+        "blueprint_id": "walker.pedestrian.0020",
+        "description_index": 9
+      },
+      "distractor": {
+        "blueprint_id": "walker.pedestrian.0006",
+        "description_index": 2
+      },
+      "counterfactual": {
+        "pair_id": "pair_028",
+        "target_slot": "A"
+      },
+      "dynamic_lateral_formation": false,
+      "initial_longitudinal_offset_m": -1.0,
+      "initial_lateral_offset_m": 0.8,
+      "minimum_spawn_distance_m": 1.0,
+      "distractor_follow_back_m": 1.2307,
+      "distractor_behavior": {
+        "mode": "steady_track"
+      }
+    },
+    "target_loss": {
+      "enabled": false,
+      "behavior_variant": null
+    },
+    "static_obstacles": {
+      "enabled": true,
+      "catalog": "assets/static_obstacle_catalog_v1.json",
+      "mode": "scene",
+      "layout_seed": 2089276323,
+      "obstacle_inflate_m": 0.3,
+      "corridor_half_width_m": 3.0,
+      "curve_maximum_curvature_rad_m": 1.25,
+      "center_progress_m": 31.312,
+      "modes": {
+        "scene": {
+          "type": "fixed_scene",
+          "detour_side": 1,
+          "prop_asset_ids": [
+            "ood_construction_cone",
+            "ood_barrel",
+            "ood_plastic_chair",
+            "bin",
+            "ood_box",
+            "ood_trash_can",
+            "bench",
+            "ood_construction_cone",
+            "ood_barrel",
+            "ood_plastic_chair"
+          ],
+          "prop_progress_offsets_m": [
+            -20.812,
+            -16.1871,
+            -11.5622,
+            -6.9374,
+            -2.3124,
+            2.3124,
+            6.9373,
+            11.5622,
+            16.1872,
+            20.812
+          ],
+          "prop_lateral_offsets_m": [
+            1.15,
+            -1.15,
+            1.0,
+            -1.05,
+            1.2,
+            -1.2,
+            1.0,
+            -1.1,
+            1.2,
+            -1.0
+          ],
+          "crowd_blueprint_ids": [],
+          "crowd_progress_offsets_m": [],
+          "crowd_lateral_offsets_m": [],
+          "detour_half_span_m": 23.312,
+          "bypass_lateral_m": 1.3
+        }
+      },
+      "layout_parameters": {
+        "layout_seed": 2089276323
+      }
+    },
+    "target_switch": {
+      "enabled": false
+    }
+  },
+  "camera_override": {
+    "profile": "g1_d455_head_top_mesh_safe_v3",
+    "calibration_status": "configured",
+    "mesh_clearance_m": 0.05,
+    "back_min_rear_offset_m": 0.24,
+    "front": {
+      "x_m": 0.0314,
+      "y_m": 0.0193,
+      "root_relative_z_m": 1.084,
+      "pitch_deg": -1.6084,
+      "yaw_deg": 1.3551,
+      "roll_deg": 0.3746,
+      "width": 640,
+      "height": 480,
+      "fov_deg": 80.3183,
+      "z_m": 1.084
+    },
+    "back": {
+      "x_m": -0.3032,
+      "y_m": 0.0137,
+      "root_relative_z_m": 1.084,
+      "pitch_deg": -6.7189,
+      "yaw_deg": 180.9236,
+      "roll_deg": 1.1776,
+      "width": 640,
+      "height": 480,
+      "fov_deg": 81.4712,
+      "z_m": 1.084
+    }
+  },
+  "weather_profile_id": "clear_midday",
+  "weather": {
+    "cloudiness": 5.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": 35.0,
+    "sun_altitude_angle": 70.0,
+    "fog_density": 0.0,
+    "fog_distance": 1000.0,
+    "wetness": 0.0
+  },
+  "leadbench": {
+    "benchmark_id": "leadbench_108",
+    "evaluation_group_id": "scene_036",
+    "start_mode": "direct_formation",
+    "people_condition": "S",
+    "route_condition": "C",
+    "difficulty_cell": "S-C",
+    "follower_reference_mode": "fixed_route",
+    "target_description": "the person dressed in a beige long-sleeved shirt and black pants",
+    "obstacle_actor_count": 10,
+    "robot_controller_nominal_speed_mps": 1.1,
+    "collision_graze_policy": {
+      "minimum_qualified_penetration_m": 0.12,
+      "maximum_consecutive_frames": 20
+    },
+    "terminal_contract": "joint_physical_goal_reasonable_distance_v3"
+  },
+  "spec_sha256": "3a4aae4d7042e5e6790d0b32343091542d8680403258f2c384a3683d6b5b9857"
+}

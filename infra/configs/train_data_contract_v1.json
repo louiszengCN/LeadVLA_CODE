@@ -1,0 +1,36 @@
+{
+  "presence": {
+    "history_window_frames": 31,
+    "history_sample_count": 5,
+    "stop_scale_max": 0.15
+  },
+  "schema_version": 1,
+  "label_contract_version": "leadvla_v3_5_train_data_v1",
+  "bbox_contract_version": "half_open_xyxy_v1",
+  "sample_dt_s": 0.1,
+  "spatial": {
+    "center_half_width_deg": 5.0,
+    "near_tolerance_m": 0.2,
+    "far_tolerance_m": 0.3,
+    "valid_observation_states": ["TRACKED", "REACQUIRING"]
+  },
+  "motion": {
+    "ema_tau_s": 0.3,
+    "history_s": 0.3,
+    "slowing_enter_mps2": -0.2,
+    "slowing_enter_s": 0.2,
+    "slowing_exit_mps2": -0.1,
+    "slowing_exit_s": 0.2,
+    "stopped_enter_mps": 0.1,
+    "stopped_enter_s": 0.3,
+    "stopped_exit_mps": 0.15,
+    "stopped_exit_s": 0.2
+  },
+  "formation": {
+    "establish_s": 0.5,
+    "correcting_enter_s": 0.3,
+    "outer_tolerance_scale": 1.5,
+    "center_bearing_tolerance_deg": 3.0,
+    "side_bearing_tolerance_deg": 3.0
+  }
+}

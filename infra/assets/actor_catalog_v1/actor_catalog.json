@@ -1,0 +1,701 @@
+{
+  "actors": [
+    {
+      "blueprint_id": "walker.pedestrian.0001",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a beige tank top and dark blue pants with boots",
+          "the person has a beige tank top, dark blue pants, and boots",
+          "the person is dressed in a beige tank top, dark blue pants, and boots",
+          "the person is wearing a beige tank top, dark blue pants, and boots",
+          "the person in a beige tank top",
+          "the person wearing a beige tank top",
+          "the person in dark blue pants",
+          "the person wearing dark blue pants",
+          "the person in a beige tank top and dark blue pants",
+          "the person wearing a beige tank top with dark blue pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0002",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a white t-shirt with a blue logo on the chest and blue jeans",
+          "the person is wearing a white t-shirt with a blue logo, blue jeans, and shoes",
+          "the person in a white and blue t-shirt",
+          "the person wearing a white and blue t-shirt",
+          "the person in blue jeans",
+          "the person wearing blue jeans",
+          "the person in a white and blue t-shirt and blue jeans",
+          "the person wearing a white and blue t-shirt with blue jeans",
+          "the person dressed in a white and blue t-shirt and blue jeans",
+          "the person whose outfit combines a white and blue t-shirt with blue jeans"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0003",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a light gray t-shirt and blue jeans with black boots",
+          "the person has a light gray t-shirt and blue jeans, paired with black boots",
+          "the person is dressed in a light gray t-shirt and blue jeans, wearing black boots",
+          "the person is wearing a light gray t-shirt, blue jeans, and black boots",
+          "the person in a light gray t-shirt",
+          "the person wearing a light gray t-shirt",
+          "the person in blue jeans",
+          "the person wearing blue jeans",
+          "the person in a light gray t-shirt and blue jeans",
+          "the person wearing a light gray t-shirt with blue jeans"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0004",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a yellow t-shirt and blue pants",
+          "the person has a yellow t-shirt and blue pants on",
+          "the person is dressed in a yellow t-shirt and blue pants",
+          "the person in a yellow t-shirt",
+          "the person wearing a yellow t-shirt",
+          "the person in blue pants",
+          "the person wearing blue pants",
+          "the person in a yellow t-shirt and blue pants",
+          "the person wearing a yellow t-shirt with blue pants",
+          "the person dressed in a yellow t-shirt and blue pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0005",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a teal tank top and red pants with sneakers",
+          "the person has a teal tank top, red pants, and sneakers on",
+          "the person is wearing a teal tank top, red pants, and sneakers",
+          "the person in a teal tank top",
+          "the person wearing a teal tank top",
+          "the person in red pants",
+          "the person wearing red pants",
+          "the person in a teal tank top and red pants",
+          "the person wearing a teal tank top with red pants",
+          "the person dressed in a teal tank top and red pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0006",
+      "annotation": {
+        "descriptions": [
+          "the person has short hair, wears a green tank top, and black pants, and is wearing shoes",
+          "the person in a green tank top",
+          "the person wearing a green tank top",
+          "the person in black pants",
+          "the person wearing black pants",
+          "the person in a green tank top and black pants",
+          "the person wearing a green tank top with black pants",
+          "the person dressed in a green tank top and black pants",
+          "the person whose outfit combines a green tank top with black pants",
+          "the person wearing shoes"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0007",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a maroon tank top and gray jeans with black boots",
+          "the person has a maroon tank top, gray jeans, and black boots",
+          "the person is dressed in a maroon tank top and gray jeans, wearing black boots",
+          "the person is wearing a maroon tank top, gray jeans, and black boots",
+          "the person in a maroon tank top",
+          "the person wearing a maroon tank top",
+          "the person in gray jeans",
+          "the person wearing gray jeans",
+          "the person in a maroon tank top and gray jeans",
+          "the person wearing a maroon tank top with gray jeans"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0008",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a red tank top and orange pants with sneakers",
+          "the person has short hair and is dressed in a red tank top with orange pants",
+          "the person has short hair, is wearing a red tank top, and orange pants",
+          "the person in a red tank top",
+          "the person wearing a red tank top",
+          "the person in orange pants",
+          "the person wearing orange pants",
+          "the person in a red tank top and orange pants",
+          "the person wearing a red tank top with orange pants",
+          "the person dressed in a red tank top and orange pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0015",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a long-sleeved shirt in dark red and brown, paired with black pants and purple shoes",
+          "the person in a dark red and brown long-sleeved shirt",
+          "the person wearing a dark red and brown long-sleeved shirt",
+          "the person in black pants",
+          "the person wearing black pants",
+          "the person in a dark red and brown long-sleeved shirt and black pants",
+          "the person wearing a dark red and brown long-sleeved shirt with black pants",
+          "the person dressed in a dark red and brown long-sleeved shirt and black pants",
+          "the person whose outfit combines a dark red and brown long-sleeved shirt with black pants",
+          "the person wearing purple shoes"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0016",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a red and black jacket with gray pants and shoes",
+          "the person has a red jacket, black upper clothing, and gray pants",
+          "the person is dressed in a red and black jacket, gray pants, and shoes",
+          "the person is wearing a red jacket, black upper clothing, gray pants, and shoes",
+          "the person in a red and black jacket",
+          "the person wearing a red and black jacket",
+          "the person in gray pants",
+          "the person wearing gray pants",
+          "the person in a red and black jacket and gray pants",
+          "the person wearing a red and black jacket with gray pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0017",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a blue jacket and khaki pants with brown shoes",
+          "the person has a blue jacket on and khaki pants, with brown shoes",
+          "the person is dressed in a blue jacket, khaki pants, and brown shoes",
+          "the person in a blue jacket",
+          "the person wearing a blue jacket",
+          "the person in khaki pants",
+          "the person wearing khaki pants",
+          "the person in a blue jacket and khaki pants",
+          "the person wearing a blue jacket with khaki pants",
+          "the person dressed in a blue jacket and khaki pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0018",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a blue shirt and khaki pants with brown shoes",
+          "the person has a blue shirt, khaki pants, and brown shoes",
+          "the person in a blue shirt",
+          "the person wearing a blue shirt",
+          "the person in khaki pants",
+          "the person wearing khaki pants",
+          "the person in a blue shirt and khaki pants",
+          "the person wearing a blue shirt with khaki pants",
+          "the person dressed in a blue shirt and khaki pants",
+          "the person whose outfit combines a blue shirt with khaki pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0019",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a beige long-sleeved shirt and dark blue pants with yellow shoes",
+          "the person has a gray long-sleeved shirt and dark blue pants, paired with yellow shoes",
+          "the person in a beige and gray long-sleeved shirt",
+          "the person wearing a beige and gray long-sleeved shirt",
+          "the person in dark blue pants",
+          "the person wearing dark blue pants",
+          "the person in a beige and gray long-sleeved shirt and dark blue pants",
+          "the person wearing a beige and gray long-sleeved shirt with dark blue pants",
+          "the person dressed in a beige and gray long-sleeved shirt and dark blue pants",
+          "the person whose outfit combines a beige and gray long-sleeved shirt with dark blue pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0020",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a beige long-sleeved shirt and black pants with boots",
+          "the person has a beige long-sleeved shirt, black pants, and boots",
+          "the person is dressed in a beige long-sleeved shirt and black pants, wearing boots",
+          "the person in a beige long-sleeved shirt",
+          "the person wearing a beige long-sleeved shirt",
+          "the person in black pants",
+          "the person wearing black pants",
+          "the person in a beige long-sleeved shirt and black pants",
+          "the person wearing a beige long-sleeved shirt with black pants",
+          "the person dressed in a beige long-sleeved shirt and black pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0021",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a red shirt and dark pants with brown shoes",
+          "the person has a red shirt, dark pants, and brown shoes",
+          "the person in a red shirt",
+          "the person wearing a red shirt",
+          "the person in dark pants",
+          "the person wearing dark pants",
+          "the person in a red shirt and dark pants",
+          "the person wearing a red shirt with dark pants",
+          "the person dressed in a red shirt and dark pants",
+          "the person whose outfit combines a red shirt with dark pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0022",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a blue denim jacket and red pants with black boots",
+          "the person has a blue denim jacket, red pants, and black boots",
+          "the person is dressed in a blue denim jacket, red pants, and black boots",
+          "the person is wearing a blue denim jacket, red pants, and black boots",
+          "the person in a blue denim jacket",
+          "the person wearing a blue denim jacket",
+          "the person in red pants",
+          "the person wearing red pants",
+          "the person in a blue denim jacket and red pants",
+          "the person wearing a blue denim jacket with red pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0023",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a green jacket and dark gray pants",
+          "the person has a green jacket and dark gray pants",
+          "the person is dressed in a green jacket and dark gray pants",
+          "the person in a green jacket",
+          "the person wearing a green jacket",
+          "the person in dark gray pants",
+          "the person wearing dark gray pants",
+          "the person in a green jacket and dark gray pants",
+          "the person wearing a green jacket with dark gray pants",
+          "the person dressed in a green jacket and dark gray pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0024",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a yellow puffer jacket and gray pants with black boots",
+          "the person in a yellow puffer jacket",
+          "the person wearing a yellow puffer jacket",
+          "the person in gray pants",
+          "the person wearing gray pants",
+          "the person in a yellow puffer jacket and gray pants",
+          "the person wearing a yellow puffer jacket with gray pants",
+          "the person dressed in a yellow puffer jacket and gray pants",
+          "the person whose outfit combines a yellow puffer jacket with gray pants",
+          "the person wearing boots"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0025",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a dark brown jacket and green pants with black boots",
+          "the person has a dark brown jacket, green pants, and black boots",
+          "the person is dressed in a dark brown jacket, green pants, and black boots",
+          "the person is wearing a dark brown jacket, green pants, and black boots",
+          "the person in a dark brown jacket",
+          "the person wearing a dark brown jacket",
+          "the person in green pants",
+          "the person wearing green pants",
+          "the person in a dark brown jacket and green pants",
+          "the person wearing a dark brown jacket with green pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0026",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a yellow puffer jacket and gray pants with black boots",
+          "the person in a yellow puffer jacket",
+          "the person wearing a yellow puffer jacket",
+          "the person in gray pants",
+          "the person wearing gray pants",
+          "the person in a yellow puffer jacket and gray pants",
+          "the person wearing a yellow puffer jacket with gray pants",
+          "the person dressed in a yellow puffer jacket and gray pants",
+          "the person whose outfit combines a yellow puffer jacket with gray pants",
+          "the person wearing boots"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0027",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a green sweater and black pants",
+          "the person has a green sweater and black pants",
+          "the person is dressed in a green sweater and black pants",
+          "the person in a green sweater",
+          "the person wearing a green sweater",
+          "the person in black pants",
+          "the person wearing black pants",
+          "the person in a green sweater and black pants",
+          "the person wearing a green sweater with black pants",
+          "the person dressed in a green sweater and black pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0028",
+      "annotation": {
+        "descriptions": [
+          "the person wears a plaid shirt in gray and white, dark pants in dark blue and black, brown shoes, and short hair",
+          "the person has a plaid shirt in gray and white, dark pants in dark blue and black, brown shoes, and short hair",
+          "the person wears a plaid shirt with gray and white colors, dark pants in dark blue and black, brown shoes, and short hair",
+          "the person in a gray and white plaid shirt",
+          "the person wearing a gray and white plaid shirt",
+          "the person in dark blue and black dark pants",
+          "the person wearing dark blue and black dark pants",
+          "the person in a gray and white plaid shirt and dark blue and black dark pants",
+          "the person wearing a gray and white plaid shirt with dark blue and black dark pants",
+          "the person dressed in a gray and white plaid shirt and dark blue and black dark pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0029",
+      "annotation": {
+        "descriptions": [
+          "the person in a blue jean jacket",
+          "the person wearing a blue jean jacket",
+          "the person in tan pants",
+          "the person wearing tan pants",
+          "the person in a blue jean jacket and tan pants",
+          "the person wearing a blue jean jacket with tan pants",
+          "the person dressed in a blue jean jacket and tan pants",
+          "the person whose outfit combines a blue jean jacket with tan pants",
+          "the person wearing shoes",
+          "the person in a blue jean jacket, tan pants, and shoes"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0030",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a dark blue uniform shirt and dark blue pants with a cap on their head",
+          "the person is dressed in a dark blue uniform shirt and dark blue pants, with a cap on their head",
+          "the person in a dark blue uniform shirt",
+          "the person wearing a dark blue uniform shirt",
+          "the person in dark blue pants",
+          "the person wearing dark blue pants",
+          "the person in a dark blue uniform shirt and dark blue pants",
+          "the person wearing a dark blue uniform shirt with dark blue pants",
+          "the person dressed in a dark blue uniform shirt and dark blue pants",
+          "the person whose outfit combines a dark blue uniform shirt with dark blue pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0031",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a red and black jacket with gray pants and shoes",
+          "the person has a red jacket, black upper clothing, and gray pants",
+          "the person is dressed in a red and black jacket, gray pants, and shoes",
+          "the person is wearing a red jacket, black upper clothing, gray pants, and shoes",
+          "the person in a red and black jacket",
+          "the person wearing a red and black jacket",
+          "the person in gray pants",
+          "the person wearing gray pants",
+          "the person in a red and black jacket and gray pants",
+          "the person wearing a red and black jacket with gray pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0032",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a dark blue uniform with matching dark blue pants and a cap on their head",
+          "the person in a dark blue uniform",
+          "the person wearing a dark blue uniform",
+          "the person in dark blue pants",
+          "the person wearing dark blue pants",
+          "the person in a dark blue uniform and dark blue pants",
+          "the person wearing a dark blue uniform with dark blue pants",
+          "the person dressed in a dark blue uniform and dark blue pants",
+          "the person whose outfit combines a dark blue uniform with dark blue pants",
+          "the person wearing shoes"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0033",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a green and black jacket with camouflage patterns, brown pants, and gray hair",
+          "the person is dressed in a camouflage-patterned jacket in green and black, paired with brown pants, and has gray hair",
+          "the person in a green and black jacket",
+          "the person wearing a green and black jacket",
+          "the person in brown pants",
+          "the person wearing brown pants",
+          "the person in a green and black jacket and brown pants",
+          "the person wearing a green and black jacket with brown pants",
+          "the person dressed in a green and black jacket and brown pants",
+          "the person whose outfit combines a green and black jacket with brown pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0034",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a dark red hoodie and black pants with black sneakers",
+          "the person has a dark red hoodie and black pants, paired with black sneakers",
+          "the person is dressed in a dark red hoodie and dark gray pants, with black sneakers",
+          "the person is wearing a dark red hoodie, black pants, and black sneakers",
+          "the person in a dark red and black hoodie",
+          "the person wearing a dark red and black hoodie",
+          "the person in dark gray and black pants",
+          "the person wearing dark gray and black pants",
+          "the person in a dark red and black hoodie and dark gray and black pants",
+          "the person wearing a dark red and black hoodie with dark gray and black pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0035",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a long coat in light gray, purple tights, and yellow boots",
+          "the person in a light gray long coat",
+          "the person wearing a light gray long coat",
+          "the person in purple tights",
+          "the person wearing purple tights",
+          "the person in a light gray long coat and purple tights",
+          "the person wearing a light gray long coat with purple tights",
+          "the person dressed in a light gray long coat and purple tights",
+          "the person whose outfit combines a light gray long coat with purple tights",
+          "the person wearing boots"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0036",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a green hooded sweatshirt, a red skirt, and green boots",
+          "the person has a green hooded sweatshirt, a white skirt, and green boots",
+          "the person is dressed in a green hooded sweatshirt, a red skirt, and green boots",
+          "the person in a green, yellow, and white hooded sweatshirt",
+          "the person wearing a green, yellow, and white hooded sweatshirt",
+          "the person in red and white skirt",
+          "the person wearing red and white skirt",
+          "the person in a green, yellow, and white hooded sweatshirt and red and white skirt",
+          "the person wearing a green, yellow, and white hooded sweatshirt with red and white skirt",
+          "the person dressed in a green, yellow, and white hooded sweatshirt and red and white skirt"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0037",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a long gray coat and gray tights with gray boots",
+          "the person in a gray long coat",
+          "the person wearing a gray long coat",
+          "the person in gray tights",
+          "the person wearing gray tights",
+          "the person in a gray long coat and gray tights",
+          "the person wearing a gray long coat with gray tights",
+          "the person dressed in a gray long coat and gray tights",
+          "the person whose outfit combines a gray long coat with gray tights",
+          "the person wearing boots"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0038",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a red jacket and black pants",
+          "the person in a red and blue jacket",
+          "the person wearing a red and blue jacket",
+          "the person in black pants",
+          "the person wearing black pants",
+          "the person in a red and blue jacket and black pants",
+          "the person wearing a red and blue jacket with black pants",
+          "the person dressed in a red and blue jacket and black pants",
+          "the person whose outfit combines a red and blue jacket with black pants",
+          "the person wearing shoes"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0039",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a dark gray vest over a light gray pants and shoes",
+          "the person in a dark gray vest",
+          "the person wearing a dark gray vest",
+          "the person in light gray pants",
+          "the person wearing light gray pants",
+          "the person in a dark gray vest and light gray pants",
+          "the person wearing a dark gray vest with light gray pants",
+          "the person dressed in a dark gray vest and light gray pants",
+          "the person whose outfit combines a dark gray vest with light gray pants",
+          "the person wearing shoes"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0040",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a beige and tan uniform with matching pants and boots",
+          "the person is dressed in a beige and tan uniform, paired with beige and tan pants and boots",
+          "the person is wearing a beige and tan uniform, consisting of pants and boots",
+          "the person is wearing a beige and tan uniform, with beige and tan pants and boots",
+          "the person in a beige and tan uniform",
+          "the person wearing a beige and tan uniform",
+          "the person in beige and tan pants",
+          "the person wearing beige and tan pants",
+          "the person in a beige and tan uniform and beige and tan pants",
+          "the person wearing a beige and tan uniform with beige and tan pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0041",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a blue jacket and brown pants",
+          "the person has a white jacket and brown pants",
+          "the person in a blue and white jacket",
+          "the person wearing a blue and white jacket",
+          "the person in brown pants",
+          "the person wearing brown pants",
+          "the person in a blue and white jacket and brown pants",
+          "the person wearing a blue and white jacket with brown pants",
+          "the person dressed in a blue and white jacket and brown pants",
+          "the person whose outfit combines a blue and white jacket with brown pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0042",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a yellow shirt and gray pants with brown shoes",
+          "the person has a yellow shirt, gray pants, and brown shoes",
+          "the person in a yellow shirt",
+          "the person wearing a yellow shirt",
+          "the person in gray pants",
+          "the person wearing gray pants",
+          "the person in a yellow shirt and gray pants",
+          "the person wearing a yellow shirt with gray pants",
+          "the person dressed in a yellow shirt and gray pants",
+          "the person whose outfit combines a yellow shirt with gray pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0043",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a white blouse and light gray pants",
+          "the person has a white blouse and light gray pants",
+          "the person is dressed in a white blouse and light gray pants",
+          "the person in a white blouse",
+          "the person wearing a white blouse",
+          "the person in light gray pants",
+          "the person wearing light gray pants",
+          "the person in a white blouse and light gray pants",
+          "the person wearing a white blouse with light gray pants",
+          "the person dressed in a white blouse and light gray pants"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0044",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a plaid shirt with light gray, white, and blue colors, paired with blue jeans and brown shoes",
+          "the person has short hair and is dressed in a plaid shirt, white and blue tones, with blue jeans and brown shoes",
+          "the person has short hair, wears a plaid shirt in light gray, white, and blue, and blue jeans with brown shoes",
+          "the person has short hair, a plaid shirt in light gray, white, and blue, blue jeans, and brown shoes",
+          "the person in a light gray, white, and blue plaid shirt",
+          "the person wearing a light gray, white, and blue plaid shirt",
+          "the person in blue jeans",
+          "the person wearing blue jeans",
+          "the person in a light gray, white, and blue plaid shirt and blue jeans",
+          "the person wearing a light gray, white, and blue plaid shirt with blue jeans"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0045",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a blue shirt and beige pants",
+          "the person in a blue shirt",
+          "the person wearing a blue shirt",
+          "the person in beige pants",
+          "the person wearing beige pants",
+          "the person in a blue shirt and beige pants",
+          "the person wearing a blue shirt with beige pants",
+          "the person dressed in a blue shirt and beige pants",
+          "the person whose outfit combines a blue shirt with beige pants",
+          "the person wearing shoes"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0046",
+      "annotation": {
+        "descriptions": [
+          "the person is wearing a gray shirt and dark gray pants",
+          "the person in a gray shirt",
+          "the person wearing a gray shirt",
+          "the person in dark gray pants",
+          "the person wearing dark gray pants",
+          "the person in a gray shirt and dark gray pants",
+          "the person wearing a gray shirt with dark gray pants",
+          "the person dressed in a gray shirt and dark gray pants",
+          "the person whose outfit combines a gray shirt with dark gray pants",
+          "the person wearing shoes"
+        ]
+      }
+    },
+    {
+      "blueprint_id": "walker.pedestrian.0047",
+      "annotation": {
+        "descriptions": [
+          "the person in a gray shirt",
+          "the person wearing a gray shirt",
+          "the person in tan pants",
+          "the person wearing tan pants",
+          "the person in a gray shirt and tan pants",
+          "the person wearing a gray shirt with tan pants",
+          "the person dressed in a gray shirt and tan pants",
+          "the person whose outfit combines a gray shirt with tan pants",
+          "the person wearing shoes",
+          "the person in a gray shirt, tan pants, and shoes"
+        ]
+      }
+    }
+  ]
+}
